@@ -1,29 +1,32 @@
-# Utsab Adhikari | IT Engineering Student
+# Utsab Adhikari
 
-👋 Hi! I’m **Utsab Adhikari**, an IT Engineering student from Nepal.  
-I’m currently exploring **C and Linux**, with good knowledge in **C, C++, Linux, Java, Next.js, and MERN stack**.  
+**IT Engineering Student | Developer | Multimedia & Systems Learner**
 
----
+I am an Information Technology Engineering student from Nepal focused on bridging low-level systems architecture with modern full-stack web engineering.
 
-## 💻 Tech Stack
+[Portfolio](https://utsabadhikari.dev) • [Email](mailto:contact@utsabadhikari.dev)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</p>
+![Profile Views](https://komarev.com/ghpvc/?username=utsabadhikari&color=000000&style=flat-square&label=PROFILE+VIEWS)
 
 ---
 
-## 🚀 Current Focus
-- Exploring **C and Linux**  
-- Building **web applications** with **Next.js**  
-- Improving **backend development and system-level programming**
+### Core Focus
+- **Systems & Multimedia:** Exploring C, Linux internals, and low-level audio/video processing pipelines.
+- **Full-Stack Engineering:** Building web applications and RESTful architectures with Next.js, Astro, and the MERN stack.
 
 ---
+
+### Technical Stack
+
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | C, C++, Java, JavaScript (ES6+), TypeScript, SQL |
+| **Frontend** | Next.js, React, Astro, HTML5, CSS3, Tailwind CSS |
+| **Backend & Databases** | Node.js, Express.js, MySQL, MongoDB |
+| **Systems & DevOps** | Linux, Docker, Git, GitHub |
+
+---
+
+### Connect
+- **Website:** [utsabadhikari.dev](https://utsabadhikari.dev)
+- **Email:** [contact@utsabadhikari.dev](mailto:contact@utsabadhikari.dev)
