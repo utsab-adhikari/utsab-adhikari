@@ -1,3 +1,5 @@
+![Utsab Adhikari banner](./utsab.webp)
+
 # Utsab Adhikari
 
 **IT Engineering Student | Developer | Multimedia & Systems Learner**
